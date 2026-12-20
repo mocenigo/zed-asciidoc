@@ -739,8 +739,8 @@ dependencies = [
 ]
 
 [[package]]
-name = "zed-asciidoc"
-version = "0.6.0"
+name = "zed-acdc-lsp"
+version = "0.6.1"
 dependencies = [
  "zed_extension_api",
 ]

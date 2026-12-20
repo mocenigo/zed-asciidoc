@@ -1,6 +1,6 @@
 [package]
-name = "zed-asciidoc"
-version = "0.6.0"
+name = "zed-acdc-lsp"
+version = "0.6.1"
 edition = "2021"
 license = "MIT"
 publish = false

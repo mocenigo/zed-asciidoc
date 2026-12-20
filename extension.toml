@@ -1,25 +1,25 @@
 id = "asciidoc"
 name = "AsciiDoc"
-version = "0.6.0"
+version = "0.6.1"
 schema_version = 1
 authors = [
     "Dunya Kirkali <dunyakirkali@gmail.com>",
-    "AMDphreak <https://github.com/AMDphreak>",
+	"Roberto Avanzi <roberto.avanzi@gmail.com>"
 ]
-description = "AsciiDoc syntax highlighting, snippets, and browser HTML preview"
-repository = "https://github.com/antora-supplemental/zed-asciidoc"
+description = "AsciiDoc grammar, LSP and snippets"
+repository = ""
 snippets = "./snippets/asciidoc.json"
 
 [grammars.asciidoc_inline]
 repository = "https://github.com/cathaysia/tree-sitter-asciidoc"
-commit = "dd042737a453599bc851b7338d9222d3bd35df53"
+commit = "c0b6adb497cb707b3a13c3d846aac1f54a1a1b5e"
 path = "tree-sitter-asciidoc_inline"
 
 [grammars.asciidoc]
 repository = "https://github.com/cathaysia/tree-sitter-asciidoc"
-commit = "dd042737a453599bc851b7338d9222d3bd35df53"
+commit = "c0b6adb497cb707b3a13c3d846aac1f54a1a1b5e"
 path = "tree-sitter-asciidoc"
 
-[language_servers.asciidoc-lsp]
+[language_servers.asciidoc]
 name = "AsciiDoc LSP"
 languages = ["AsciiDoc"]
